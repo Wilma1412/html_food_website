@@ -1,0 +1,70 @@
+body{
+    background: linear-gradient(50deg,lightgreen,lightsalmon,lightgreen);
+    font-family: "Comic Sans Ms";
+    text-align: center;
+
+}
+h1{
+    font-family: sans-serif;
+    font-size: 40px;
+}
+h2{
+    background: linear-gradient(45deg,red,black,red);
+color: wheat;
+padding:5px;
+margin:5px;
+border-radius: 50px;
+font-family: sans-serif;
+    font-size: 40px;
+}
+table{
+    width: 70%;
+    text-align: center;
+}
+h3{
+    background: linear-gradient(90deg,red,black,red);
+color: wheat;
+padding:5px;
+margin:10px;
+border-radius: 50px;
+font-family: sans-serif;
+    font-size: 40px;
+}
+table{
+    width: 70%;
+    text-align: center;
+}
+h4{
+    background: linear-gradient(70deg,red,black,red);
+color: wheat;
+padding:5px;
+margin:10px;
+border-radius: 50px;
+font-family: sans-serif;
+    font-size: 40px;
+}
+h5{
+    background: linear-gradient(45deg,red,black,red);
+color: wheat;
+padding:5px;
+margin:10px;
+border-radius: 50px;
+font-family: sans-serif;
+    font-size: 40px;
+}
+table{
+    width: 70%;
+    text-align: center;
+}
+
+h6{
+    background: linear-gradient(45deg,red,black,red);
+color: wheat;
+padding:5px;
+margin:10px;
+border-radius: 50px;
+font-family: sans-serif;
+    font-size: 20px;
+}
+
+
